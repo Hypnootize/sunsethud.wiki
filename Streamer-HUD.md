@@ -6,7 +6,7 @@ The treamer mode aims to remove all the information that could be used to track 
 
 ## HOW TO ACTIVATE THE STREAMER MODE
 
-Navigate to `sunsethud\customizations` look for the `streamermode_` folder and simply rename it to `streamermode` to enable it.
+Navigate to `sunsethud\customizations` look for the `streaming_` folder and simply rename it to `streaming` to enable it.
 
 Its advised to enable or disable the streamer mode when you are outside of the game to prevent some minor bugs but it should also be possible to toggle it on and off while in game just make sure to `hud_reloadscheme` once you enable/disable it!
 
