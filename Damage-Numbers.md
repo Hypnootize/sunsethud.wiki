@@ -1,9 +1,16 @@
 # DAMAGE NUMBERS
 
-## HOW TO ENABLE DAMAGE NUMBERS
+## HOW TO ENABLE THE FLOATING DAMAGE NUMBERS
 Open the game console and type in `hud_combattext 1` to activate the damage numbers
 
-## DAMAGE NUMBERS COLOR
+## HOW TO ENABLE THE STATIC DAMAGE NUMBERS
+* Navigate to the `customizations` folder and open the `damage.res` file
+* Inside the file remove the double `//` before `#base...` from the DAMAGE ABOVE THE HEALTH ENABLED customization line in order to enable it
+* Now add the double `//` to the other line that was previously active in order to disable it. ONLY ONE LINE SHOULD STAY UNCOMMENTED (NO //).
+
+The same process can be used the other way around to enable or disable either customization line!
+
+## FLOATING DAMAGE NUMBERS COLOR
 The floating damage numbers color can be changed only through TF2 commands, precisely:
 
 `hud_combattext_red`
