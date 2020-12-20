@@ -8,7 +8,6 @@
 ## 🔧 [CUSTOMIZATION](https://github.com/Hypnootize/Sunset-Hud/wiki/Customization)
 * [CROSSHAIRS](https://github.com/Hypnootize/Sunset-Hud/wiki/Crosshairs)
 * [COLORS](https://github.com/Hypnootize/Sunset-Hud/wiki/Colors)
-* [FONTS](https://github.com/Hypnootize/Sunset-Hud/wiki/Fonts)
 * [CHAT](https://github.com/Hypnootize/Sunset-Hud/wiki/Chat)
 * [DAMAGE NUMBERS](https://github.com/Hypnootize/Sunset-Hud/wiki/Damage-Numbers)
 * [HEALTH STYLE](https://github.com/Hypnootize/Sunset-Hud/wiki/Health)
