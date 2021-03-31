@@ -33,7 +33,7 @@ If the hud is installed correclty your custom folder should look something like 
 I suggest using `"tf_hud_target_id_disable_floating_health" "1"` since the floating version is not as consistent and is known to bug every now and then!
 
 ## FIXING THE HUD FOR DIFFERENT RESOLUTIONS
-If your game is running on any aspect ration different than 16:9 checkout the process on how to apply the needed fixes to run the HUD on your specific ratio [HERE](https://github.com/Hypnootize/Sunset-Hud/wiki/Resolution-Fixes)
+If your game is running on any aspect ration different than 16:9 check out the process on how to apply the needed fixes to run the HUD on your specific ratio [HERE](https://github.com/Hypnootize/Sunset-Hud/wiki/Resolution-Fixes)
 
 ## INSTALLATION TROUBLESHOOT
-If you ran into any problem while installing the HUD checkout the [TROUBLESHOOT](https://github.com/Hypnootize/Sunset-Hud/wiki/Troubleshoot) section to see the fixes for the most common problems!
+If you ran into any problem while installing the HUD check out the [TROUBLESHOOT](https://github.com/Hypnootize/Sunset-Hud/wiki/Troubleshoot) section to see the fixes for the most common problems!
