@@ -1,15 +1,27 @@
 # HITMARKERS
 
-![](https://i.imgur.com/bTdarjc.png)
+![](https://i.imgur.com/HGt9HHy.png)
 
 ## ENABLING THE HITMARKER
+* Navigate to `sunsethud\customizations\crosshairs and hitmarker animation.txt`
+* Remove the double slash `//` from both `Animate "Hitmarker"...` lines in order to activate them.
 
-* Pick an hitmarker from the screenshot above
-* Navigate to `sunset hud\customizations\hitmarkers.res`
-* Edit the `"visible"` to `"1"` for the choosen hitmartker
+## EDITING THE HITMARKER
+### CHANGING HITMARKER TYPE
 
-## RESIZING THE HITMARKER
-You can resize each himarker by increasing or decreasing the `"wide"` & `"tall"` values, make sure to use the same value for both!
+* Navigate to `sunsethud\customizations\crosshairs and hitmarker.res` and scroll down to the HitMarker section
+* Choose a hitmarker from the screenshot above and use its attached letter as a value for `"labelText"`
 
-## CHANGING THE HITMARKER COLOR
-The hitmarker color can be changed from `sunset hud\customizations\colors.res` by editing the **R**(red) **G**(green) **B**(blue) **A**(alpha) code of `"hitmarker"`
+_for example with `"labelText"` `"s"` we will get the Overwatch styled hitmartker_
+
+### CHANGING HITMARKER SIZE
+Edit the `"font"` value to resize the hitmarker , any size between `Size:10 |` and `Size:30 |` is selectable
+
+### ENABLING/DISABLING THE OUTLINE
+Edit the `"font"` value again to enable or disable the outline by simply changing it from `"Size:18 | Outline:OFF"` to `Size:18 | Outline:ON` or the other way around
+
+### HITMARKER POSITIONING
+Edit both `"xpos"` and `"ypos"` values to perfectly center the crosshair. By default they will be set to `"cs-0.5"`, you can add decimals to this value in order to move the hitmarker left/right (xpos) and up/down (ypos). For example `"cs-0.490"` to move the hitmarker up or left a bit or `"cs-0.510"` to move the hitmarker down or right a bit
+
+### HITMARKER COLOR
+The hitmarker color can be changed from `sunsethud\customizations\colors.res` by editing the **R**(red) **G**(green) **B**(blue) **A**(alpha) code of `"hitmarker"`
