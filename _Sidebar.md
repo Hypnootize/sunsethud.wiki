@@ -12,6 +12,7 @@
 * [CHAT](https://github.com/Hypnootize/Sunset-Hud/wiki/Chat)
 * [DAMAGE NUMBERS](https://github.com/Hypnootize/Sunset-Hud/wiki/Damage-Numbers)
 * [HEALTH STYLE](https://github.com/Hypnootize/Sunset-Hud/wiki/Health)
+* [UBER METER](https://github.com/Hypnootize/Sunset-Hud/wiki/Uber)
 * [SCOREBOARD](https://github.com/Hypnootize/Sunset-Hud/wiki/Scoreboard)
 * [TEAM STATUS](https://github.com/Hypnootize/Sunset-Hud/wiki/Team-Status)
 * [TRANSPARENT VIEWMODELS](https://github.com/Hypnootize/Sunset-Hud/wiki/Transparent-Viewmodels)
