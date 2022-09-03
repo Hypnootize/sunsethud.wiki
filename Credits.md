@@ -4,6 +4,8 @@
 * **Crosshairs:** Broesel, Knuckles, Seeker, m0re, Fog, ToonHud, Garm3n
 * **Streamer Mode:** Whisker, Omnibombulator
 * **Material Design VTFS:** extracrispy & Rawsor
+* **Transparent Viewmodels:** JarateKing, komorebi
+* **Speedometer:** Waldo, quickkennedy, SgtPugs, Peaches
 
 # SPECIAL THANKS
 
