@@ -1,6 +1,6 @@
 # SPEEDOMETER
 
-![](https://i.imgur.com/8MZI8c2.png)
+![](https://i.imgur.com/AFCDbTI.png)
 
 In order to enable the speedometer:
 
