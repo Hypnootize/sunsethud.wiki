@@ -1,7 +1,6 @@
 # Links
 
-* [SCREENSHOTS LIGHT THEME](https://imgur.com/a/4BZs0ih)
-* [SCREENSHOTS LIGHT THEME](https://imgur.com/a/Z8KJa9B)
-* [HUDS.TF](https://huds.tf/site/s-Sunset-Hud)
+* [SCREENSHOTS](https://imgur.com/a/cJYtauq)
 * [TEAMFORTRESS.TV](https://www.teamfortress.tv/53596/sunset-hud)
-* [DIRECT DOWNLOAD](https://github.com/Hypnootize/Sunset-Hud/archive/master.zip)
+* [HUDS.TF](https://huds.tf/site/s-Sunset-Hud)
+* [DIRECT DOWNLOAD](https://github.com/Hypnootize/sunsethud/archive/master.zip)
