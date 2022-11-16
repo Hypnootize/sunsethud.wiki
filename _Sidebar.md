@@ -20,12 +20,11 @@
 * [STREAMER HUD](https://github.com/Hypnootize/Sunset-Hud/wiki/Streamer-HUD)
 * [MENU BACKGROUND](https://github.com/Hypnootize/Sunset-Hud/wiki/Menu-Background)
 
-## 🔗 [LINKS](https://github.com/Hypnootize/Sunset-Hud/wiki/Links)
-* [DOWNLOAD](https://github.com/Hypnootize/Sunset-Hud/archive/master.zip)
-* [SCREENSHOTS LIGHT THEME](https://imgur.com/a/4BZs0ih)
-* [SCREENSHOTS DARK THEME](https://imgur.com/a/Z8KJa9B)
+## 🔗 [LINKS](https://github.com/Hypnootize/sunsethud/wiki/Links)
+* [DOWNLOAD](https://github.com/Hypnootize/sunsethud/archive/master.zip)
+* [SCREENSHOTS](https://imgur.com/a/cJYtauq)
 * [TEAMFORTRESS.TV](https://www.teamfortress.tv/53596/sunset-hud)
 * [HUDS.TF](https://huds.tf/site/s-Sunset-Hud)
 
 ## ❤️ CREDITS
-* [CREDITS](https://github.com/Hypnootize/Sunset-Hud/wiki/Credits)
+* [CREDITS](https://github.com/Hypnootize/sunsethud/wiki/Credits)
