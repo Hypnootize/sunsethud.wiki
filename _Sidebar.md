@@ -1,4 +1,4 @@
-![](https://i.imgur.com/1VRpU68.png)
+![](https://i.imgur.com/2IkzACq.png)
 
 ## ⚙️ [SETUP](https://github.com/Hypnootize/Sunset-Hud/wiki/Setup)
 * [INSTALLATION](https://github.com/Hypnootize/Sunset-Hud/wiki/Installation)
