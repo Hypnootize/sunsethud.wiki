@@ -1,4 +1,4 @@
-![](https://i.imgur.com/B6g5fCV.png)
+![](https://i.imgur.com/tYNx9fY.png)
 
 # WELCOME TO THE SUNSET HUD WIKI!
 Use the side bar to navigate the wiki pages and find useful informations and instructions about SunsetHUD!
