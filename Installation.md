@@ -25,7 +25,7 @@ If the hud is installed correclty your custom folder should look something like 
 
 **SUNSETHUD FOLDER PATH:**
 
-![](https://i.imgur.com/1OSHtcm.png)
+![](https://i.imgur.com/VtkI10c.png)
 
 ## FIXING THE HUD FOR DIFFERENT RESOLUTIONS
 If your game is running on any aspect ration different than 16:9 check out the process on how to apply the needed fixes to run the HUD on your specific ratio [HERE](https://github.com/Hypnootize/sunsethud/wiki/Resolution-Fixes)
