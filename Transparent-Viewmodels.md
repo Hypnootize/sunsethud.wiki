@@ -1,6 +1,6 @@
 # TRANSPARENT VIEWMODELS
 
-![](https://i.imgur.com/xRxwM7D.png)
+![](https://i.imgur.com/091w7d2.png)
 
 In order to enable the transparent viewmodels:
 
