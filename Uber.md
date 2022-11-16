@@ -1,6 +1,6 @@
 # UBERCHARGE METER
 
-![](https://i.imgur.com/FNST2Eb.png)
+![](https://i.imgur.com/4UuNOkm.png)
 
 The ubercharge meter will be disabled by default, if you want to enable the meter customization:
 
