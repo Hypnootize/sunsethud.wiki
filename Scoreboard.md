@@ -1,7 +1,7 @@
 # SCOREBOARDS
 Sunset HUD supports 4 different scoreboards for 6v6, 9v9, 12v12 and 16v16 and each one features two different version with stats enabled or disabled.
 
-![](https://i.imgur.com/e7wYid1.png)
+![](https://i.imgur.com/RFHjays.png)
 
 ## HOW TO SWITCH SCOREBOARDS
 
