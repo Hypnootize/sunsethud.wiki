@@ -1,7 +1,7 @@
 # TEAM STATUS
 Sunset HUD currently features three different versions for the team status
 
-![](https://i.imgur.com/LpixIYq.png)
+![](https://i.imgur.com/TCEmzZ6.png)
 
 The team status with the big health bar without names will be enabled by default, if you wish to switch to a different version:
 
