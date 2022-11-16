@@ -1,6 +1,8 @@
 # MENU BACKGROUND
 ## HOW TO USE CUSTOM BACKGROUNDS
 
+![](https://i.imgur.com/ZLhW5Yd.png)
+
 * Convert the image you want to use as background into a .vtf (if you don't know how to do this checkout this quick [GUIDE](https://steamcommunity.com/sharedfiles/filedetails/?id=626439672))
 
 * Make four copies of the .vtf and call them:
