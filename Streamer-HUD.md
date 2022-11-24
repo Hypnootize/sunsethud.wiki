@@ -2,7 +2,7 @@
 
 ## WHAT DOES THE STREAMER MODE DO?
 
-The treamer mode aims to remove all the information that could be used to track the server you're playing in such as server names, player names, avatars and many more in order to reduce the possibility of stream snipes and DDoS.
+The streamer mode aims to remove all the information that could be used to track the server you're playing in such as server names, player names, avatars and many more in order to reduce the possibility of stream snipes and DDoS.
 
 ## HOW TO ACTIVATE THE STREAMER MODE
 
