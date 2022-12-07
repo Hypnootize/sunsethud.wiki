@@ -15,6 +15,7 @@
 * [UBER METER](https://github.com/Hypnootize/Sunset-Hud/wiki/Uber)
 * [SCOREBOARD](https://github.com/Hypnootize/Sunset-Hud/wiki/Scoreboard)
 * [TEAM STATUS](https://github.com/Hypnootize/Sunset-Hud/wiki/Team-Status)
+* [ROUND COUNTER](https://github.com/Hypnootize/Sunset-Hud/wiki/Round-Counter)
 * [SPEEDOMETER](https://github.com/Hypnootize/Sunset-Hud/wiki/Speedometer)
 * [TRANSPARENT VIEWMODELS](https://github.com/Hypnootize/Sunset-Hud/wiki/Transparent-Viewmodels)
 * [STREAMER HUD](https://github.com/Hypnootize/Sunset-Hud/wiki/Streamer-HUD)
