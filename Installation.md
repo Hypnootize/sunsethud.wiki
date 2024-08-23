@@ -15,7 +15,7 @@ First navigate to `C:\Program Files (x86)\Steam\steamapps\common\Team Fortress 2
 
 You can also open your custom folder from `Steam > Library > TF2 > Properties > Local Files > Browse`
 
-Now simply paste the previously copied `sunsethud-master.zip` folder and the job is done!
+Now simply paste the previously copied `sunsethud-master` folder and the job is done!
 
 If the hud is installed correclty your custom folder should look something like this:
 
