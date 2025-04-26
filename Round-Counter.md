@@ -1,6 +1,6 @@
 # ROUND COUNTER
 
-![](https://i.imgur.com/6VnTWSL.png)
+![68747470733a2f2f692e696d6775722e636f6d2f36566e5457534c2e706e67](https://github.com/user-attachments/assets/94f14965-2d8a-467a-83ec-62531fb8582a)
 
 The round counter is disabled by default, if you wish to enabled it:
 
