@@ -1,5 +1,6 @@
 # HUD CROSSHAIRS
-![](https://i.imgur.com/HGt9HHy.png)
+
+![68747470733a2f2f692e696d6775722e636f6d2f484774394848792e706e67](https://github.com/user-attachments/assets/4045b4b4-e192-4b85-8c60-9dad270ea404)
 
 ## ENABLING THE CROSSHAIR
 * Navigate to `sunsethud\customizations\crosshairs and hitmarker.res`
@@ -25,6 +26,6 @@ The crosshair color can be changed from `sunsethud\customizations\colors.res` by
 # ANIMATING THE CROSSHAIR
 The HUD crosshair can be animated to make it flash everytime an enemy was hit, to do so navigate to `sunsethud\customizations\crosshairs and hitmarker animation.txt` and from this file simply remove the double slash `//` from both `Animate "CustomCrosshair"...` lines in order to activate them.
 
-![](https://i.imgur.com/AFQN0yb.png)
+![68747470733a2f2f692e696d6775722e636f6d2f4146514e3079622e706e67](https://github.com/user-attachments/assets/ba54bfca-c4c8-49b0-99fe-f8473d67c9fb)
 
 The flash color is set to be red by default but it can be changed from `sunsethud\customizations\colors.res` once again, by editing the `"Crosshair Pulse"` color code.
