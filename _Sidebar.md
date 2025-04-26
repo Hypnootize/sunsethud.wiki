@@ -1,4 +1,5 @@
-![](https://i.imgur.com/2IkzACq.png)
+![66_Banner_Square](https://github.com/user-attachments/assets/0bf52281-7c01-4331-8260-ac9ca0f277b2)
+
 
 ## ⚙️ [SETUP](https://github.com/Hypnootize/Sunset-Hud/wiki/Setup)
 * [INSTALLATION](https://github.com/Hypnootize/Sunset-Hud/wiki/Installation)
