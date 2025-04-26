@@ -1,6 +1,6 @@
 # HITMARKERS
 
-![](https://i.imgur.com/HGt9HHy.png)
+![68747470733a2f2f692e696d6775722e636f6d2f484774394848792e706e67](https://github.com/user-attachments/assets/fa92e4b0-639d-4aa3-9b3a-f4d6f72fc2d3)
 
 ## ENABLING THE HITMARKER
 * Navigate to `sunsethud\customizations\crosshairs and hitmarker animation.txt`
