@@ -1,7 +1,7 @@
 # HEALTH STYLE
 Sunset HUD currently supports two styles of health:
 
-![](https://i.imgur.com/ZP34hmT.png)
+![68747470733a2f2f692e696d6775722e636f6d2f5a503334686d542e706e67](https://github.com/user-attachments/assets/2e20cc84-de89-4f4c-b6f1-95f44b8be15b)
 
 The normal health without health cross will be enabled by default, if you want to switch to the health cross:
 
@@ -11,6 +11,6 @@ The normal health without health cross will be enabled by default, if you want t
 
 the final result should look like this where the `HEALTH CROSS ENABLED` line is uncommented (Active) and the HEALTH CROSS DISABLED is commented (Inactive)
 
-![](https://i.imgur.com/Dxqn5BZ.png)
+![68747470733a2f2f692e696d6775722e636f6d2f4478716e35425a2e706e67](https://github.com/user-attachments/assets/8e7b5dbe-c931-4fe0-8f49-193ce7309a5c)
 
 The same process can be used the other way around to enable or disable either customization line!
