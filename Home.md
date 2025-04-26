@@ -1,4 +1,4 @@
-![](https://i.imgur.com/tYNx9fY.png)
+![68_Banner_Thin_Blur](https://github.com/user-attachments/assets/f601c816-5309-4d33-988d-ccff8198be89)
 
 # WELCOME TO THE SUNSET HUD WIKI!
 Use the side bar to navigate the wiki pages and find useful informations and instructions about SunsetHUD!
