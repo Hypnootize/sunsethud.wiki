@@ -16,7 +16,7 @@ for example `hud_combattext_red 255; hud_combattext_green 255; hud_combattext_bl
 
 #### DAMAGE SIZE AND STYLE CUSTOMIZATION
 
-![](https://i.imgur.com/R353s7B.png)
+![68747470733a2f2f692e696d6775722e636f6d2f523335337337422e706e67](https://github.com/user-attachments/assets/90132fff-38fc-4d31-8d5e-2f14fdef928a)
 
 In order to customize the damage numbers size or style:
 * Navigate to `sunsethud\customizations\Damage.res`
